@@ -5,7 +5,7 @@ date: '2023-02-10'
 slug: []
 categories: [conference, workshop, academia, music cognition, music theory, music science]
 tags: [conference, workshop, academia, music cognition, music theory, music science]
-draft: no
+draft: false
 ---
 
 I was fortunate to spend this last week at [Monte Verità](https://en.wikipedia.org/wiki/Monte_Verit%C3%A0) in Switzerland, attending a workshop on [decoding musical structure](https://www.epfl.ch/labs/dcml/workshops/decoding-musical-structure-theory-computation-and-neuroscience/).

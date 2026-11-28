@@ -5,7 +5,7 @@ date: '2023-06-06'
 slug: []
 categories: [reading, literature, music cognition, music theory]
 tags: [reading, literature, music cognition, music theory]
-draft: no
+draft: false
 ---
 
 We ended the academic year reading [Dynamic models for musical rhythm perception and coordination](https://www.frontiersin.org/articles/10.3389/fncom.2023.1151895/full).

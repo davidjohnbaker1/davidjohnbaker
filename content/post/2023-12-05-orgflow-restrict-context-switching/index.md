@@ -5,7 +5,7 @@ date: '2023-12-07'
 slug: []
 categories: [orgflow, gtd, productivity, vim, emacs]
 tags: [orgflow, gtd, productivity, vim, emacs]
-draft: yes
+draft: true
 ---
 
 

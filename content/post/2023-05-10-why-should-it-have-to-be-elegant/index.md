@@ -5,7 +5,7 @@ date: '2023-05-10'
 slug: []
 categories: [short, music science, humanities, science, STEM]
 tags: [short, music science, humanities, science, STEM]
-draft: no
+draft: false
 ---
 
 One of the best questions to ask yourself (and others) is: 

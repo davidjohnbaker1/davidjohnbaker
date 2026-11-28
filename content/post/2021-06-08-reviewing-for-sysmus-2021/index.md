@@ -5,7 +5,7 @@ date: '2021-06-08'
 slug: []
 categories: [sysmus, music science, peer review]
 tags: [sysmus, music science, peer review]
-draft: no
+draft: false
 ---
 
 Having just completed a few abstract reviews for [SysMus 21](https://sites.google.com/view/sysmus21/home), I have a two thoughts I think are worth sharing.

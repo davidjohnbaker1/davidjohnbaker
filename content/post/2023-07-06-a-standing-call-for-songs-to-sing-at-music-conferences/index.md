@@ -5,7 +5,7 @@ date: '2023-07-06'
 slug: []
 categories: [academia, conference, music, quality of life]
 tags: [academia, conference, music, quality of life]
-draft: no
+draft: false
 ---
 
 I have always wanted to assemble a small book of easy enough to sight-sing songs for academic music conferences.

@@ -5,7 +5,7 @@ date: '2023-12-10'
 slug: []
 categories: [orgflow, gtd, productivity, vim, emacs]
 tags: [orgflow, gtd, productivity, vim, emacs]
-draft: yes
+draft: true
 ---
 
 Sort of overlooked as good thing in GTD, but you can save everything in GTD.

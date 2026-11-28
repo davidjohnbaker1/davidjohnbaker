@@ -5,7 +5,7 @@ date: '2023-12-09'
 slug: []
 categories: [orgflow, gtd, productivity, vim, emacs]
 tags: [orgflow, gtd, productivity, vim, emacs]
-draft: yes
+draft: true
 ---
 
 Again, many levels to have reguarly sheduled things, all in org mode.

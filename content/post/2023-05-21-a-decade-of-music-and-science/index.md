@@ -5,7 +5,7 @@ date: '2023-05-21'
 slug: []
 categories: [career, diary, music science, personal]
 tags: [career, diary, music science, personal]
-draft: no
+draft: false
 ---
 
 A few days ago [Amy Belfi](https://twitter.com/amy_belfi/status/1659725273972056064) pointed out it's been ten years since we met.

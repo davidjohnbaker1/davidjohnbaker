@@ -5,7 +5,7 @@ date: '2023-02-07'
 slug: []
 categories: [orgflow, gtd, emacs, orgmode, productivity, worklife balance, quality of life]
 tags: [orgflow, gtd, emacs, orgmode, productivity, worklife balance, quality of life]
-draft: yes
+draft: true
 ---
 
 If I had to describe my orgflow system in a single pass, I think it would be this:

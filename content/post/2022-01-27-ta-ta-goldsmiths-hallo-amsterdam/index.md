@@ -5,7 +5,7 @@ date: '2022-01-28'
 slug: []
 categories: [career, academia]
 tags: [career, academia]
-draft: no 
+draft: false
 ---
 
 Today is my last day working as a Postdoc in the [Department of Psychology](https://www.gold.ac.uk/psychology/) at Goldsmiths, University of London.

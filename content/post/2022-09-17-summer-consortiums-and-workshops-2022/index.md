@@ -5,7 +5,7 @@ date: '2022-09-17'
 slug: []
 categories: []
 tags: []
-draft: no
+draft: false
 ---
 
 I've have the pleasure of spending  the last two weeks traveling for work.

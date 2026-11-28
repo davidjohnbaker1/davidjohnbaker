@@ -5,7 +5,7 @@ date: '2023-12-05'
 slug: []
 categories: [orgflow, gtd, productivity, vim, emacs]
 tags: [orgflow, gtd, productivity, vim, emacs]
-draft: no
+draft: false
 ---
 
 Many people's interest in organizational systems is directly proportional to how over-committed they are in the moment.

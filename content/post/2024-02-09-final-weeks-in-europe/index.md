@@ -5,7 +5,7 @@ date: '2024-02-09'
 slug: []
 categories: []
 tags: []
-draft: no
+draft: false
 ---
 
 For those who have yet to hear the news, in the next few weeks I will be moving back to the USA.

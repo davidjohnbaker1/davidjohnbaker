@@ -5,7 +5,7 @@ date: '2023-01-18'
 slug: []
 categories: [orgflow, gtd, productivity, academic-life, vim, emacs]
 tags: [orgflow, gtd, productivity, academic-life, vim, emacs]
-draft: no
+draft: false
 ---
 
 As foreshadowed in the introductory post in this series, the `orgflow` system is not meant to make you more productive.

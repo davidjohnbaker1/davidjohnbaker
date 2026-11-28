@@ -5,7 +5,7 @@ date: '2021-09-30'
 slug: []
 categories: []
 tags: []
-draft: no 
+draft: false
 ---
 
 I think I am finally settled into the groove of working part-time.

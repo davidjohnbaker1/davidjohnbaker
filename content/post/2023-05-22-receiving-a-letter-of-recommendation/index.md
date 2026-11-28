@@ -5,7 +5,7 @@ date: '2023-05-22'
 slug: []
 categories: [academia, career advice, education, reference, faq]
 tags: [academia, career advice, education, reference, faq]
-draft: no
+draft: false
 ---
 
 If you are reading this, you are either thinking about or have asked me to write you a letter of recommendation.

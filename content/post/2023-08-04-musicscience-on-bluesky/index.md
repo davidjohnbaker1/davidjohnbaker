@@ -5,7 +5,7 @@ date: '2023-08-04'
 slug: []
 categories: [bluesky, musicscience, music, science, icmpc17]
 tags: [bluesky, musicscience, music, science, icmpc17]
-draft: no
+draft: false
 ---
 
 During my lunch breaks this week, I figured out how to set up a #musicscience feed on Bluesky.

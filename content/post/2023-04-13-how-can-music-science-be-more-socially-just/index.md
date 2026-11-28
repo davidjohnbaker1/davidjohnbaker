@@ -5,7 +5,7 @@ date: '2023-04-13'
 slug: []
 categories: [article, music science, peer review, publication, anti-racism, smpc]
 tags: [article, music science, peer review, publication, anti-racism, smpc]
-draft: no
+draft: false
 ---
 
 Today we submitted the transcript of the panel that the [Society for Music and Perception's Anti Racism and Equity Committee](https://musicperception.org/smpc-arec.html) organized at last summer's conference in Portland, Oregon. 

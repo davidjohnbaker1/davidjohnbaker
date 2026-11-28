@@ -5,7 +5,7 @@ date: '2022-05-05'
 slug: []
 categories: [data science, career advice, post academia, altac]
 tags: [data science, career advice, post academia, altac]
-draft: no
+draft: false
 ---
 
 This week I gave an invited talk as a part of the [Australian Music and Psychology Society]()'s Amplify Your Research speaker series.

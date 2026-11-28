@@ -5,7 +5,7 @@ date: '2023-12-06'
 slug: []
 categories: [orgflow, gtd, productivity, vim, emacs]
 tags: [orgflow, gtd, productivity, vim, emacs]
-draft: no
+draft: false
 ---
 
 There are several cornerstones of this system. 

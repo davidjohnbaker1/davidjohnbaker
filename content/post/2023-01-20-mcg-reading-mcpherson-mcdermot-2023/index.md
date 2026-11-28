@@ -5,7 +5,7 @@ date: '2023-01-20'
 slug: []
 categories: [reading, literature, music cognition, music theory, aural skills, timbre]
 tags: [reading, literature, music cognition, music theory, aural skills, timbre]
-draft: no
+draft: false
 ---
 
 This week for the [Music Cognition Reading Group](https://musicreadinggroup.wordpress.com/) we read [Relative pitch representations and invariance to timbre](https://www.sciencedirect.com/science/article/abs/pii/S001002772200316X?dgcid=rss_sd_all) by [Malinda McPherson](https://twitter.com/MalindaJMcP) and [Josh McDermott](https://twitter.com/JoshHMcDermott).

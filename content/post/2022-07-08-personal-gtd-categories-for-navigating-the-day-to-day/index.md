@@ -5,7 +5,7 @@ date: '2022-07-08'
 slug: []
 categories: [productivity, gtd]
 tags: [productivity, gtd]
-draft: no
+draft: false
 ---
 
 After asking Twitter which categories they used to basically "group" together the many "things" in which they have to do, I was mostly met with people (in private) being like "I have no idea even what you are asking".

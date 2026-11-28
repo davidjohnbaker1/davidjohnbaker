@@ -5,7 +5,7 @@ date: '2024-03-01'
 slug: []
 categories: [bluesky, computation, music science, science]
 tags: [bluesky, computation, music science, science]
-draft: no
+draft: false
 ---
 
 I'm always interested in 'hot takes' on micro-blogging platforms that take issues with scientific research done on music.

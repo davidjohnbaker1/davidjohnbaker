@@ -5,7 +5,7 @@ date: '2023-01-09'
 slug: []
 categories: [orgflow, gtd, productivity, academic-life, vim, emacs]
 tags: [orgflow, gtd, productivity, academic-life, vim, emacs]
-draft: no
+draft: false
 ---
 
 We have introduced a new monthly standing meeting at the [Music Cognition Group](https://www.mcg.uva.nl/) where the focus is meant to be on _how_ to work.

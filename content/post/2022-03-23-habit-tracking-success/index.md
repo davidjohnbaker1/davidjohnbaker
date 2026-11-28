@@ -5,7 +5,7 @@ date: '2022-03-23'
 slug: []
 categories: [productivity]
 tags: [productivity]
-draft: no
+draft: false
 ---
 
 It's important to invest in yourself, regardless of your employment situation.

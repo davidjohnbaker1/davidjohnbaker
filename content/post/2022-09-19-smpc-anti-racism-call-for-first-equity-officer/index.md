@@ -5,7 +5,7 @@ date: '2022-09-19'
 slug: []
 categories: []
 tags: []
-draft: no
+draft: false
 ---
 
 Last week members of [SMPC](https://musicperception.org/index.html) got an email for several board positions, one of which is the new Equity Officer (a recently converted member at large).

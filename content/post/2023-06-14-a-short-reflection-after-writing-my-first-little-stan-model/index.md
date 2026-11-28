@@ -5,7 +5,7 @@ date: '2023-06-14'
 slug: []
 categories: [computation, stan, R, stats, Bayes, postdoc]
 tags: [computation, stan, R, stats, Bayes, postdoc]
-draft: no
+draft: false
 ---
 
 During my postdoc, I've resolved to better understand Bayesian statistics.

@@ -5,7 +5,7 @@ date: '2024-02-09'
 slug: []
 categories: [personal, diary]
 tags: [personal, diary]
-draft: no
+draft: false
 ---
 
 I spent the last six years (mostly) working as an academic in the UK and Europe researching questions at the overlap of music and science. 

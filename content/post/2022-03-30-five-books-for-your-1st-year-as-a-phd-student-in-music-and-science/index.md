@@ -5,7 +5,7 @@ date: '2022-04-12'
 slug: []
 categories: [reading, grad school, books, advising]
 tags: [reading, grad school, books, advising]
-draft: no
+draft: false
 ---
 
 When you first dive into the field of music and science as a graduate student, you might be tempted to dive straight into your niche and start reading anything and everything related to your thesis topic.

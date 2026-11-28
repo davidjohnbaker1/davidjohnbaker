@@ -5,7 +5,7 @@ date: '2023-02-02'
 slug: []
 categories: [academia, education, personal, career]
 tags: [academia, education, personal, career]
-draft: no
+draft: false
 ---
 
 Today marks a peculiar anniversary.

@@ -5,7 +5,7 @@ date: '2023-09-13'
 slug: []
 categories: [bluesky, musicscience,academia,music,faq]
 tags: [bluesky, musicscience,academia,music,faq]
-draft: no
+draft: false
 ---
 
 This post is a brief description and concise argument concerning BlueSky and the #musicscience community.

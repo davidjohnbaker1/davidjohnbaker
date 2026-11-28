@@ -5,7 +5,7 @@ date: '2023-08-22'
 slug: []
 categories: [personal, quality of life]
 tags: [personal, quality of life]
-draft: no
+draft: false
 ---
 
 Today marks the end of my summer holidays (for the most part).

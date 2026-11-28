@@ -5,7 +5,7 @@ date: '2023-10-18'
 slug: []
 categories: [talk, uva, musical memory]
 tags: [talk, uva, musical memory]
-draft: no
+draft: false
 ---
 
 Yesterday I had the pleasure of giving a talk as part of the [Centre for Music and Science](https://cms.mus.cam.ac.uk/) seminar series at the University of Cambridge.

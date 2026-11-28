@@ -5,7 +5,7 @@ date: '2024-02-16'
 slug: []
 categories: [blog, guest blog, music, science, universality, scicomm]
 tags: [blog, guest blog, music, science, universality, scicomm]
-draft: no
+draft: false
 ---
 
 At the end of last month, a [short piece I wrote for Duolingo was published on their blog](https://blog.duolingo.com/is-music-a-universal-language/).

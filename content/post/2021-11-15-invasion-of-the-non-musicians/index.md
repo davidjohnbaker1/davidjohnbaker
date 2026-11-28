@@ -5,7 +5,7 @@ date: '2021-11-15'
 slug: []
 categories: [music, science, humanities, STEM]
 tags: [music, science, humanities, STEM]
-draft: no
+draft: false
 ---
 
 At the end of last week [Ted Gioia](https://twitter.com/tedgioia/status/1459193464445415429) shared a [blog post](https://tedgioia.substack.com/p/have-non-musicians-taken-over-music) that reminded him of "the STEM-ification of musicology and how desperately we need more interdisciplinary dialogue about music".

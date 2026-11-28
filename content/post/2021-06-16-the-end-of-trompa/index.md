@@ -5,7 +5,7 @@ date: '2021-06-16'
 slug: [academic, trompa, music, digital humanities]
 categories: [academic, trompa, music, digital humanities]
 tags: []
-draft: no
+draft: false
 ---
 
 Last Month [TROMPA](https://trompamusic.eu/) had its 36th month meaning the project is "technically" over.

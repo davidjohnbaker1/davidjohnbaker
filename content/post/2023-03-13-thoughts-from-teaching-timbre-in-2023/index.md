@@ -5,7 +5,7 @@ date: '2023-03-13'
 slug: []
 categories: [education, timbre, music, music theory, music science]
 tags: [education, timbre, music, music theory, music science]
-draft: no
+draft: false
 ---
 
 I spent the second half of last week in the UK, doing an in-depth dive on [spectrograms](https://en.wikipedia.org/wiki/Spectrogram) at both [Goldsmiths](https://www.gold.ac.uk/pg/msc-music-mind-brain/) and [Cambridge](https://cms.mus.cam.ac.uk/).

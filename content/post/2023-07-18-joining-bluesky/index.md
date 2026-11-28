@@ -5,7 +5,7 @@ date: '2023-07-18'
 slug: []
 categories: [conference, music science, quality of life, Twitter]
 tags: [conference, music science, quality of life, Twitter]
-draft: no
+draft: false
 ---
 
 

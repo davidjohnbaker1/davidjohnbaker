@@ -5,7 +5,7 @@ date: '2023-02-16'
 slug: []
 categories: [impulse talk, music science, computation, pedagogy]
 tags: [impulse talk, music science, computation, pedagogy]
-draft: no
+draft: false
 ---
 
 > Sketch of impluse talk I planned to deliver at [Monte Verita Workshop](https://davidjohnbaker.rbind.io/posts/2023-02-09-monte-verit-workshop-2023/)
