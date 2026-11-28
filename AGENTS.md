@@ -133,7 +133,10 @@ Result on 2026-11-28: clean build. The only live URL dropped was `/post/math-typ
 
 ## Open items
 
-1. **`public/` is load-bearing.** Netlify runs `hugo` into the committed `public/` without
+1. **`public/` is load-bearing.** (Partly addressed: `static/_redirects` force-redirects (`301!`)
+   all 118 old `/posts/...` URLs, plus stale `/page/20-21/` and two dead tag pages, to current
+   pages. Some stale `/posts/` copies loaded CSS from `localhost:4321` after a 2024 local
+   `hugo server` run wrote into `public/`.) Netlify runs `hugo` into the committed `public/` without
    cleaning it, so stale files there are still served. In particular, old `/posts/<slug>/`
    URLs (pre-2021 slugs) exist only in `public/`, and posts link to some of them
    (e.g. the Huron post links to `/posts/2023-05-21-...`). Before untracking `public/`,
