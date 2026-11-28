@@ -13,24 +13,24 @@ math: no
 ---
 
 We're nearing the point of saturation when it comes to data science blogs.
-The amount of reccomended Medium, Towards Data Science, Analytics Vidhya, or whatever website you can post to articles that come up on my suggested reading on my phone is unending. 
+The amount of recommended Medium, Towards Data Science, Analytics Vidhya, or whatever website you can post to articles that come up on my suggested reading on my phone is unending. 
 Why? 
 Because aspiring data scientists have repeatedly been told that one of the best ways to break into data science is to:
 
 > START. A. BLOG.
 
-You, an aspiring member of the workforce, not only should be refining all your technical skills as you apply for jobs, brush up your LinkedIn profile, refactor all that code from that one project you still have yet to set to public on Githhub, but in addition to _all_ that (and your normal life) should devote time to writing data science blogs.^[I assume if you clicked on the title you're here for that reason...]
+You, an aspiring member of the workforce, not only should be refining all your technical skills as you apply for jobs, brush up your LinkedIn profile, refactor all that code from that one project you still have yet to set to public on Github, but in addition to _all_ that (and your normal life) should devote time to writing data science blogs.^[I assume if you clicked on the title you're here for that reason...]
 
 This is a lot to ask of someone applying for jobs. 
 
 And as many of our students at [Flatiron School](https://flatironschool.com/) have pointed out, there is not only a sea, but an ocean of data science blog posts out there.
 There are so many out there (of [varying quality](https://twitter.com/statsepi/status/1215932060172455936?s=20)) and there seems to be such a push for aspiring data scientists to blog that one of our students joked (maybe not?) that their final project should be a bot that writes data science blog posts just to keep up appearances.
 In many ways, I couldn't argue with them, it seems that this advice of starting a blog and blogging is pushed on people wanting to break into data science and what results is a collection of very OK posts when you click around on [Medium](medium.com).
-This influx of blogs from people-yet-to-get-hired also means that there are a lot of people who are probably under-qualfied to write about the tutorial they set out to detail, especially if it's about stats.
+This influx of blogs from people-yet-to-get-hired also means that there are a lot of people who are probably under-qualified to write about the tutorial they set out to detail, especially if it's about stats.
 Hello [Dunning-Kruger](https://en.wikipedia.org/wiki/Dunning%E2%80%93Kruger_effect).
 In some ways, because there are so many posts out there, writing a bad blog post at this point would probably do you more harm than good.^[It probably should go without saying, but if you write factually incorrect information on your blog, you are going to have a lot of explaining to do...]  
 
-But as I thought about this AI Blog Bot that one of our students came up with and the sea of bad blogs out there, deep down in my teacher bones I felt that starting a blog is _still_ a good idea.^[Also being tainted by a lot of suviorship bias]
+But as I thought about this AI Blog Bot that one of our students came up with and the sea of bad blogs out there, deep down in my teacher bones I felt that starting a blog is _still_ a good idea.^[Also being tainted by a lot of survivorship bias]
 Like all thoughts, I couldn't put my finger on it right away, but this post here is sets out to address the real reasons why in 2020 I _STILL_ think people should be starting a blog if they are interested in breaking into the world of data science (or really whatever you're into).
 
 ## The "Point" of a Data Science Blog
@@ -59,17 +59,17 @@ It's something a [lizard person](https://en.wikipedia.org/wiki/Reptilian_conspir
 
 Let me expand a bit.
 Social media and the online presence thing really never "clicked" for me until I started just interacting with other people and started getting reactions from "famous" people.
-I still remember when I watched [The Inturrupters](https://en.wikipedia.org/wiki/The_Interrupters) when I was like 22 and I tweeted about how much I liked the documentary and one of the people central to the documentary-- [Gary Slutkin](https://twitter.com/GSlutkin) -- not only liked the tweet, but commented back.
+I still remember when I watched [The Interrupters](https://en.wikipedia.org/wiki/The_Interrupters) when I was like 22 and I tweeted about how much I liked the documentary and one of the people central to the documentary-- [Gary Slutkin](https://twitter.com/GSlutkin) -- not only liked the tweet, but commented back.
 
 It blew my mind that for a fleeting moment I had some sort of interaction with someone who I had no connection to.
 And this really hasn't gone away.
-A few years later I remembering feeling like a nerd when [Hadley Wickhamn](https://twitter.com/hadleywickham) liked one of my stupid tweets.
+A few years later I remembering feeling like a nerd when [Hadley Wickham](https://twitter.com/hadleywickham) liked one of my stupid tweets.
 I even screenshotted it for my collection. 
 
 ![](/img/blogblog/hadley_like.png)
 
 Of course not every interaction is with someone that is "twitter famous", the most useful connections I have had on Twitter were throughout my Ph.D. finding so many people that share a common interest (what lead to the [#musicscience](https://twitter.com/search?q=%23musicscience&src=typed_query) hash tag!!).
-These connections have lead to things that I value (relationships with other people with shared intersts) and have also led to things of value (getting offers for data science gigs based on some of my data science posts) because I was able to start some sort of relationship.
+These connections have lead to things that I value (relationships with other people with shared interests) and have also led to things of value (getting offers for data science gigs based on some of my data science posts) because I was able to start some sort of relationship.
 
 The point I am trying to make here is not that it feels nice to get people to like your memes,^[Though always very nice] but that social media allows everyone the chance to start a relationship with someone before you actually have a relationship with them.
 By blogging and having a bit of a social media presence, you are able to kind of "front load" what that relationship could be.

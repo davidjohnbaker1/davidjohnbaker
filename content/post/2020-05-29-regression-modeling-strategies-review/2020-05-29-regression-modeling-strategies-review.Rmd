@@ -67,7 +67,7 @@ Because there was *so much* new information being conveyed, if Dr. Harrell would
 What I found particularly helpful about this walk through (and many others, which is why I think these screencasts by [Julia Silge](https://www.youtube.com/channel/UCTTBgWyJl2HrrhQOOc710kA/videos) and [David Robinson](https://www.youtube.com/user/safe4democracy/videos) have become so popular) is the chance to see what an analysis looks like through the eyes of an expert. 
 
 Personally, I feel I learn best when trying to emulate in the presence of an expert with them gently guiding me when I go off course.
-This might come from my background as a musician, but I personally can’t think of anything more powerful from a pedagogical standpoint than one-on-one pedagogy (For more reading I remember seeing some refereneces to this in [Teaching Tech Together](http://teachtogether.tech/#) both [here](http://teachtogether.tech/#ref-Coll1991) and [here](http://teachtogether.tech/#ref-Casp2007))), but of course this doesn’t scale well.
+This might come from my background as a musician, but I personally can’t think of anything more powerful from a pedagogical standpoint than one-on-one pedagogy (For more reading I remember seeing some references to this in [Teaching Tech Together](http://teachtogether.tech/#) both [here](http://teachtogether.tech/#ref-Coll1991) and [here](http://teachtogether.tech/#ref-Casp2007))), but of course this doesn’t scale well.
 
 What’s the answer then?
 
@@ -84,7 +84,7 @@ So hopefully going forward I will be able to start hacking away at all this, thi
 
 The last thought I wanted to end on regarding things I took away from the course (so I can also come back to and know that I actually did feel this) was more of a lateral learning moment in hearing many times that the goals with a lot of the statistical modeling that I do, there is way less on the line than what others have to deal with.
 
-There arn’t millions of dollars of government money on experiments I design and I’m very glad that degree of ischemia is not the dependent variable I need to model in a clinical trial. 
+There aren’t millions of dollars of government money on experiments I design and I’m very glad that degree of ischemia is not the dependent variable I need to model in a clinical trial. 
 Relative to this kind of work, there’s no reason for me to get as stressed about many of my modeling choices in my goofy reaction time studies where I am looking at recreating a [WEIRD](https://en.wikipedia.org/wiki/Psychology#WEIRD_bias) subject’s implicit understanding of Western tonal music via some sort of behavioral paradigm.
 Yes, I might get it wrong, but if you can’t be wrong, you’re really not doing science. 
 

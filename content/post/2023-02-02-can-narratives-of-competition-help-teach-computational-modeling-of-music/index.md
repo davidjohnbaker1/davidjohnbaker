@@ -8,7 +8,7 @@ tags: [impulse talk, music science, computation, pedagogy]
 draft: false
 ---
 
-> Sketch of impluse talk I planned to deliver at [Monte Verita Workshop](https://davidjohnbaker.rbind.io/posts/2023-02-09-monte-verit-workshop-2023/)
+> Sketch of impulse talk I planned to deliver at [Monte Verita Workshop](https://davidjohnbaker.rbind.io/posts/2023-02-09-monte-verit-workshop-2023/)
 
 One axis to conceptualize teaching is on a continuum from the procedural to the abstract. 
 When I refer to procedural teaching, I am referring to teaching someone how to _do something_.

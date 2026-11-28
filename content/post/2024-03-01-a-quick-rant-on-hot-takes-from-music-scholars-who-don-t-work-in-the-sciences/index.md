@@ -51,7 +51,7 @@ The beauty of computational models is that you have a clear starting place for t
 A great example of this is [Peter and Marcus's paper on consonance perception](https://psycnet.apa.org/fulltext/2019-79761-001.html).
 The brief summary of it is that there are of course many competing ideas of what causes something to be perceived as consonant or dissonant.
 The big contenders were interference, periodicity/harmonicity, and cultural familiarity.
-Related to this idea of ideas being underspecified is just how many different instatiations of "things musicologists and composers have been saying for ages" can be constructed to describe the same thing (See the paper's Figure 1).
+Related to this idea of ideas being underspecified is just how many different instantiations of "things musicologists and composers have been saying for ages" can be constructed to describe the same thing (See the paper's Figure 1).
 It takes time and care to formalize these ideas to the point that they can be compared in the boring and tedious way that lets us better understand how this phenomena links to other things we know.
 
 ### It shouldn't always have to be groundbreaking

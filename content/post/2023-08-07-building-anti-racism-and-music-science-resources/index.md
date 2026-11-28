@@ -17,7 +17,7 @@ Maybe in the form of a community designed lesson plan, that helps researchers st
 
 On more than one occasion, I have had people ask if something like this does exist and each time have just had to say that [this is something that the SMPC AREC committee wants to get to soon, but just has not yet](https://musicperception.org/smpc-arec.html).
 
-This type of thing has also been on my mind given many of the on-going discussions concerning [sexisim and AI](https://osf.io/preprints/socarxiv/jqxb6/), recent work relating to the [ethics work group for the musicality and genomics consortium](https://www.mcg.uva.nl/musicgens/wgs.html), and reading articles about [facial recognition technology unsurprisingly leading to the false arrest of at least six people, all of which were black](https://www.nytimes.com/2023/08/06/technology/facial-recognition-false-arrest.html).
+This type of thing has also been on my mind given many of the on-going discussions concerning [sexism and AI](https://osf.io/preprints/socarxiv/jqxb6/), recent work relating to the [ethics work group for the musicality and genomics consortium](https://www.mcg.uva.nl/musicgens/wgs.html), and reading articles about [facial recognition technology unsurprisingly leading to the false arrest of at least six people, all of which were black](https://www.nytimes.com/2023/08/06/technology/facial-recognition-false-arrest.html).
 
 Just thinking out loud here, but a reading list or bibliography specific to music science would ideally have...
 

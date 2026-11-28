@@ -99,7 +99,7 @@ A secondary point I am hoping to make here is that instead of doubling down on a
 Now I really don't want this to come across as a "well this academic research doesn't help anyone" type of sentiment. 
 I'm a firm believer in the need for researchers, especially in the humanities, to pursue questions that do not seem to have any immediate relevance whatsoever to "the real world".^[AKA the possibility to improve neoliberal markets AKA how can this make me some money]
 
-The reason I am thinking about this is because of that earlier dread I was talking about and feeling that the time I am investing in academia writing papers about memory for melodies is not really helping anyone immediatly at the end of the day and seems to consume my entire being.
+The reason I am thinking about this is because of that earlier dread I was talking about and feeling that the time I am investing in academia writing papers about memory for melodies is not really helping anyone immediately at the end of the day and seems to consume my entire being.
 I (secretly) tell myself that "Well, when you get that sweet "job" and all this gets published, it'll aalllll be worth it and people will benefit from my work"!
 But even IF that obvious lie I tell myself is true, the person who benefits the most from that long cycle of work the most, if I am being honest, is me.
 I think it's good research (or else I wouldn't do it), but I don't think I should kid myself about who really benefits from this work.
@@ -139,8 +139,8 @@ Instead, the charity could try to rely on the already established community conn
 Instead they could assemble a small team of local community members that all have an interest in having some sort of impact, (contrasted to the disinterested interest we read about in research methods) then as a team, come up with question that are impacting the community and in need of change,
  work with those with more experience in creating better questions, then use this network of co-researchers to go on foot and reach over 500 people in the local community.
 
-Not only does this result in a better sampling than just throwing up a [Mechancial Turk](https://www.mturk.com/) (which this population in particular would probably not use), but in taking this approach the team is able to solve problems in the process.
-For example, if "everybody knows" that access to information about local services and isolation is a problem for older people, why not additionally equip those adminstering the survey with tools to connect those being interviewed with information that could start to solve these problems in process.
+Not only does this result in a better sampling than just throwing up a [Mechanical Turk](https://www.mturk.com/) (which this population in particular would probably not use), but in taking this approach the team is able to solve problems in the process.
+For example, if "everybody knows" that access to information about local services and isolation is a problem for older people, why not additionally equip those administering the survey with tools to connect those being interviewed with information that could start to solve these problems in process.
 Doing this jumps the model of waiting for rounds of peer review before research can be "used".
 And more importantly, when it finally does get published, who benefits more?
 The academic with a new line on their CV or the people who were surveyed?
@@ -160,7 +160,7 @@ Having the privilege of this experience really reinforced an opinion that I was 
 I have a couple of reasons now as why I would argue for this.
 
 The first is that it gets you out of the Ivory Tower for a bit.
-Not only can you actually begin to see what skills are transferable in a meaningful way^[and begin to ameliorate the exestential dread of what happens if I don't get "a job"], but you can also just see if it really is [the subject of your Ph.D] that you can't live without, even though you haven't ever experienced anything else.
+Not only can you actually begin to see what skills are transferable in a meaningful way^[and begin to ameliorate the existential dread of what happens if I don't get "a job"], but you can also just see if it really is [the subject of your Ph.D] that you can't live without, even though you haven't ever experienced anything else.
 Doing an internship like this (or however it's cast) allows Ph.D students to learn a totally different language and value structure that without learning, will make applying for non-academic jobs _much_ more difficult.
 I'd like to think that incorporating something like this would make for a stronger application when it comes to applying for academic jobs, but I guess that is something yet to be found out.
 
@@ -168,7 +168,7 @@ It's also a chance to live a lifestyle that is outside of the Ivory Tower grind.
 Again, it might be that it really is this very specific subset of a work field called Music Theory (in my case) that you can't live without.
 Maybe it's just that people like research and talking about the subject area at hand as a part of a community with a shared set of values.
 This might not be charity as it was in my case, but I seriously think there is a lot that Music Ph.Ds (humanities) could offer in non-profits arts settings (thinking orchestral management, arts organizations).
-I'd bet there are probably some arts organizatoins that could use a bit of help in summer from someone with rigerous research training, in-depth domain knowledge, and if you paid them an honest day's work it'd be be more per hour than what's expected in a Ph.D program. 
+I'd bet there are probably some arts organizations that could use a bit of help in summer from someone with rigorous research training, in-depth domain knowledge, and if you paid them an honest day's work it'd be be more per hour than what's expected in a Ph.D program. 
 Doing this would also have people put their money where their mouth is about career diversity and the real values and value of doing a Ph.D in the arts where the only real end goal is "the job".
 
 Again, this is very easy for me to armchair theorize about^[What else are blogs good for other than mindless armchair theorizing and not thought out footnotes?!], but if cultivating these relationships from academia to outside the Tower is that hard, I feel like that might just speak to the insularity of academia.

@@ -21,26 +21,26 @@ And then at the most random of times, I'd be reminded of this lack of attending 
 The guilt trip would be worse if it was a skill that in the long run I knew would actually make my life easier. 
 
 A great example of this for academics like myself in similar positions is learning about computer science and programming. 
-Unfortunatly, I am a self-taught programmer for the most part.
+Unfortunately, I am a self-taught programmer for the most part.
 This means that my teacher was me, who didn't know much about where I should be spending my time and energy while learning.
-What guided my progress was having to exectue a specific task or analysis, often with a very real due date and responsibility to other people, which just added to the stress of having to learn some skill. 
+What guided my progress was having to execute a specific task or analysis, often with a very real due date and responsibility to other people, which just added to the stress of having to learn some skill. 
 
-In practice, what this looked like (with R being my first langauage) was starting out thinking that programming was akin to typing out the point-and-click ritual of something that you'd do in something like SPSS, with the eventual end goal of just being able to do more and more complex analyses.
-Maybe borrowing or getting inpiration from other people's code, eventually absorbing good and bad practice, almost haphazardly. 
+In practice, what this looked like (with R being my first language) was starting out thinking that programming was akin to typing out the point-and-click ritual of something that you'd do in something like SPSS, with the eventual end goal of just being able to do more and more complex analyses.
+Maybe borrowing or getting inspiration from other people's code, eventually absorbing good and bad practice, almost haphazardly. 
 
 The times in which I would find something better, the experience was always transformative.
 I specifically remember the feeling of relief early on in my R programming of copying and pasting some `do.call()` to get a bunch of `csv`s to merge or re-factoring some repeated code into a set of functions that I could use and just reference in another file. 
 
 Knowing how helpful each of these little experiences were in the moment, it makes sense that if I have to work for the next thirty or so years, that there must be other "things" that I can learn that are going to make my life a lot easier in the long run.
 In the case of programming, this is by far the clearest example.
-But there are other activities like learning new langauges, becoming more knowledaglbe about statistics, playing piano, and staying healthy that also fall into this category.
+But there are other activities like learning new languages, becoming more knowledgeable about statistics, playing piano, and staying healthy that also fall into this category.
 
 All of these things (and more) is a lot to keep track of, especially with actual work responsibilities to manage.
 And until recently, I never felt like I really was actually on top of it, or at least on track.
 That is until recently, when I sort of had two ideas collide.
 
 The first was the result of listening to a lot of audio books (something I actually do a lot of since getting an Audible subscription, found it's great for going about my daily life in London). 
-Every so often I read a "productivty book" (Getting Things Done, Deep Work, things your tech bro colleauges make their personality for a few months) and a few months ago this was [Atomic Habits](https://www.goodreads.com/book/show/40121378-atomic-habits).
+Every so often I read a "productivity book" (Getting Things Done, Deep Work, things your tech bro colleagues make their personality for a few months) and a few months ago this was [Atomic Habits](https://www.goodreads.com/book/show/40121378-atomic-habits).
 
 My honest opinion of the book is that it [could have been a pamphlet](https://s3.amazonaws.com/jamesclear/Atomic+Habits/Habits+Cheat+Sheet.pdf), but the ideas in the book were generally pretty good and were a nice condensation of thoughts on how to actually build habits.
 
@@ -50,7 +50,7 @@ The idea (though confounded in many ways) was that a 1% decrease in your ability
 As a computational model, I don't think this makes any sense (in this form).
 But it did resonate with my experience of the pain of having many days go by in which I did not at least somewhat engage with something I wanted to do.
 
-The second point came from reading [Getting Things Done](https://gettingthingsdone.com/) last year and now being on a quest to slowly intergrate that methodology more in my life.
+The second point came from reading [Getting Things Done](https://gettingthingsdone.com/) last year and now being on a quest to slowly integrate that methodology more in my life.
 A big key to GTD is having a weekly review (for several reasons).
 But specific to this whole situation I have been talking about, the weekly review allows you to take a pro-active look at all the things that you are choosing not to prioritise at the moment, rather than having some lurking idea or project spring itself on you when you are already feeling down on yourself. 
 
@@ -61,13 +61,13 @@ The TLDR of this post is that I just now use this app and really, really like it
 
 The way it works is you set up a few habits that you just want to keep an eye on, then just literally set up the least ambitious version of the habit, setting the rate that you want to attend to it (always low balling what you can actually do).
 
-So, for example, I have been using Duolingo to help me learn Dutch phrases and volcabulary.
+So, for example, I have been using Duolingo to help me learn Dutch phrases and vocabulary.
 With this, the question then becomes, what is the smallest unit of learning Dutch I could do?
 In the case of keeping Duo happy (you know what I am talking about if you've used this app before), it's just one lesson.
 None of this ambitious 15 minutes a day or watching some Dutch TV or whatever.
 Just log on, do some lesson, get a tick on the streak.
 
-For the langauge learning, it's one of the few I actually want to set a rate of learning every day. 
+For the language learning, it's one of the few I actually want to set a rate of learning every day. 
 The only other one is drinking two litres of water.
 
 The other ones happen less frequently.
@@ -84,7 +84,7 @@ But the point of seeing it with the other habits is that it links back to GTD of
 
 Of course there is a temptation to just pile on a lot onto this app (a bad idea, future projects should go on in the "Future Projects" list), the point of this app is to more have general categories of areas of meaning in your life that you want to spend time doing regularly.
 
-It's very true that how you spend your days is how you spend your life, so having this structure really protects and priortises this. 
+It's very true that how you spend your days is how you spend your life, so having this structure really protects and prioritises this. 
 
 But the biggest win I have had basically doing this (and thinking about this recently), is that I have not had any of those "Ah, why haven't I started learning X, Y, or Z" in the past few months.
 It feels like I have more control or maybe agency in how I spend my day to day. 

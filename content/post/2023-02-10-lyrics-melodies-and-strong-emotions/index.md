@@ -8,7 +8,7 @@ tags: [article, replication, music science, peer review, publication]
 draft: false
 ---
 
-Last week a [paper](https://journals.sagepub.com/doi/abs/10.1177/10298649221149109) that [Mitty Ma](https://twitter.com/Zaubermt), [Emily Elliott](https://twitter.com/LSUemily) and some of my former LSU colleagues worked on was published at Musicae Scientae.
+Last week a [paper](https://journals.sagepub.com/doi/abs/10.1177/10298649221149109) that [Mitty Ma](https://twitter.com/Zaubermt), [Emily Elliott](https://twitter.com/LSUemily) and some of my former LSU colleagues worked on was published at Musicae Scientiae.
 
 {{< resize-image src="msmitty.png" alt="" >}}
 

@@ -10,7 +10,7 @@ draft: false
 
 Today marks the end of my summer holidays (for the most part).
 For better or worse, I crammed a lot of annual leave into the end of July and August.
-This included two weekend trips (one to boulder in Fontainbleau, another to hike Scafell Pike in the Lake District) and one very big road trip along the North American East Coast.
+This included two weekend trips (one to boulder in Fontainebleau, another to hike Scafell Pike in the Lake District) and one very big road trip along the North American East Coast.
 It was a lot of camping, driving, and realizing I need to carry a kit with me to make nice coffee when traveling. 
 
 I really enjoyed being back in both the US and Canada, it felt so familiar and easy to drive down highways for miles with unending forest on either sides.

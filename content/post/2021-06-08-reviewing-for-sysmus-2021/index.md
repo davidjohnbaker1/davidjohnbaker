@@ -31,5 +31,5 @@ Thankfully the fact that you (as a SysMus reviewer) can write directly to the au
 
 This is all to say that without either the ability to get direct feedback on what you do submit or having a dedicated space where an early career researcher can have a meaningful interaction with someone "outside" their "home" area of interest, getting the perspectives and voices we need going between disciplines is dead before it even gets a chance to get going. 
 
-Yes this of course takes way more effort on behalf of those giving the feedback, but it feels like the investment in the community will be deeply worth it down the road if people are serious about not having research commmunities be as insular.
+Yes this of course takes way more effort on behalf of those giving the feedback, but it feels like the investment in the community will be deeply worth it down the road if people are serious about not having research communities be as insular.
 

@@ -83,7 +83,7 @@ Why is this interesting?
 Well in theory, just using this data alone, you could tell what subject pool someone came out of based on a single, weird, very subjective question.
 I think that's interesting. 
 
-So out of the PCA we got both an empirical way of pre-dominatness (if you buy the swap) and evidence that music training is playing a role here.
+So out of the PCA we got both an empirical way of pre-dominantness (if you buy the swap) and evidence that music training is playing a role here.
 
 Now this of course raises a lot of questions about definitions, participant strategies, and possible circularities in how we think about what it means for a musical sound to be called something, in this case pre-dominant.
 We of course attend to these in our discussion a bit (also because of a similar exploration we did using a reviewer's suggestion of HCA).

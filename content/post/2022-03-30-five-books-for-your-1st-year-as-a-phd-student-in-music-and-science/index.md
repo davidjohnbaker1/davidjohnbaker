@@ -37,7 +37,7 @@ These include:
 
 - Karl Popper and demarcation
 - Kuhn and Lakatos: paradigms and programmes
-- Neymen, Pearson, and Hypothesis testing
+- Neyman, Pearson, and Hypothesis testing
 - Bayes and the probability of hypotheses
 - Fisher and likelihood: the Royall road to evidence
 
@@ -47,11 +47,11 @@ What the book did for me is disentangle the many traps you can fall into doing e
 After reading more about the bigger philosophical backdrop of why something like null hypothesis significance testing (NHST) is used to sidestep the problem of induction, stats just started making more sense to me in a way I find hard to describe retrospectively.
 For me, it was the linking of stats to the larger scientific and philosophical problems that moved stats from something you need to do to, to something you will really start to care about if you care about your research.
 
-Reading both the Neymen-Pearson and Bayesian chapters really made me question if I did think there is an outside objective world with regular stable properties that we can measure?
+Reading both the Neyman-Pearson and Bayesian chapters really made me question if I did think there is an outside objective world with regular stable properties that we can measure?
 Or instead if our understanding of the world can only be reflected in a subjective, inductive way?
 And how would we accept the latter, knowing it's difficult, if not impossible, to have subjective notions of probability without objective notions of probability?
 
-Reading this book then inspired me to go on and read many of the classics that are discussed like [The Structure of Scientific Revolutions](https://en.wikipedia.org/wiki/The_Structure_of_Scientific_Revolutions), [Agaist Method](https://en.wikipedia.org/wiki/Against_Method), and a few more contemporary books that I have yet to read like [Statistical Inference as Sevre Testing](https://books.google.co.uk/books?id=i_5tDwAAQBAJ).
+Reading this book then inspired me to go on and read many of the classics that are discussed like [The Structure of Scientific Revolutions](https://en.wikipedia.org/wiki/The_Structure_of_Scientific_Revolutions), [Against Method](https://en.wikipedia.org/wiki/Against_Method), and a few more contemporary books that I have yet to read like [Statistical Inference as Sevre Testing](https://books.google.co.uk/books?id=i_5tDwAAQBAJ).
 
 Other people I have recommended this book to have felt similarly.
 
@@ -97,7 +97,7 @@ Like [Greg Wilson]() talks about in [Teaching Tech Together](), you want to star
 
 This book is also great from pedagogical point of view.
 You have code to copy, specific learning objectives, questions to check for understanding to ask other people about.
-And if you know this cover to cover, you're all set for becoming a certfied [RStudio Tidyverse Instructor]()! 
+And if you know this cover to cover, you're all set for becoming a certified [RStudio Tidyverse Instructor]()! 
 
 
 ### Engaging Music  
@@ -120,7 +120,7 @@ Seeing the sensitivity needed to carefully dissect the context and motivation fo
 And I think this is best done by actually reading analyses instead of some high level document about [the two cultures]().
 You could also try your hand at reading some articles from [MTO](https://www.mtosmt.org/index.php) or the [Journal of Music Theory](https://read.dukeupress.edu/journal-of-music-theory) but some of those are just so niche and the writing style assumes so much of the reader that it might be better to start out with something intended for those just getting started in it.
 
-And if any theorists are reading this and have a better updated suggestion, I'd love to know a better reccomendation.
+And if any theorists are reading this and have a better updated suggestion, I'd love to know a better recommendation.
 
 ### Any Edited Collection 
 

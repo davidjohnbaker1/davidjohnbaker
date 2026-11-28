@@ -122,14 +122,14 @@ The other major issue of one discipline encroaching on another also, again, to m
 This is of course a bit more difficult to disentangle because what has been thought of as "music" research and "science" research have historically been more intertwined.
 
 But in a more contemporary sense, music researchers and science researchers are often interested in very different kinds of questions.
-They also adopt very different epistomological and ontological assumptions about the subject of their research. 
+They also adopt very different epistemological and ontological assumptions about the subject of their research. 
 This might be the real issue that generates this rift.
 And to assume that there is only one, and that one is traditionally music's point-of-view, feels like it is committing the exact sin of saying science is being too monolithic.
 
 Or maybe it's humanities music researcher's fear that the public will be unquestioning in their reading of any scientific literature.
 This is also a real concern, but feels like the enemy here is scienceism, not the literature that has been referenced, is the problem.
 
-It is not as if there is core, finite, and bounded set of "music" questions (and assumed shared epistomological point-of-view) that is still in need of being "discovered" and that by adding Science to it, somehow this makes it better or more efficient ([Feyerabend's Cosmology A, p. 198](https://monoskop.org/images/7/7e/Feyerabend_Paul_Against_Method.pdf)).
+It is not as if there is core, finite, and bounded set of "music" questions (and assumed shared epistemological point-of-view) that is still in need of being "discovered" and that by adding Science to it, somehow this makes it better or more efficient ([Feyerabend's Cosmology A, p. 198](https://monoskop.org/images/7/7e/Feyerabend_Paul_Against_Method.pdf)).
 Often I feel that if you take the questions of those who work in music departments and then add Science without thinking critically, this almost inevitably makes the research worse.
 
 It should be also noted that not all musicologist's questions of interest are even made better with the tools of science.
@@ -153,6 +153,6 @@ A lot of the 'Non-musicians' are probably actually very well trained in what the
 Second, just because you have traditional music training, it doesn't follow that you'll be automatically helpful on other projects.
 An advanced degree in music does not guarantee this and you are setting people up for failure if you tell them this.
 What is needed is to actually read the articles (not what other people say about them) that have been written and ask questions when you don't understand.
-We should work to provide as much infrastructure as possible to help people pursue the questions they find interesting and expose people to many different methods, questions, and epistomologies as we can during training.
+We should work to provide as much infrastructure as possible to help people pursue the questions they find interesting and expose people to many different methods, questions, and epistemologies as we can during training.
 
 So, yes, maybe the tweet version of this blog is "yeah, more interdisciplinary dialogue!", but it's way more interesting than that. 

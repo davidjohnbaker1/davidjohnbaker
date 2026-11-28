@@ -25,7 +25,7 @@ I also am involved on project related to **data education**, **audio branding**,
 
 * [Values to Value Slide Deck for Early Career Academics](https://docs.google.com/presentation/d/1dZEO8i__Q6nZGzXccFkTEnwktxdAJYPhuVb1Lo0ekxk/edit?usp=sharing)
 * [AMP Talk on Data Science after Academia](https://davidjohnbaker.rbind.io/posts/2022-05-05-considering-plan-d-data-science-after-academia/)
-* [Preparing for Industry after Sysematic Musicology](https://davidjohnbaker.rbind.io/posts/2020-06-09-life-after-a-phd-in-systematic-musicology-how-you-might-prepare-for-industry/life-after-a-phd-in-systematic-musicology-how-you-might-prepare-for-industry/)
+* [Preparing for Industry after Systematic Musicology](https://davidjohnbaker.rbind.io/posts/2020-06-09-life-after-a-phd-in-systematic-musicology-how-you-might-prepare-for-industry/life-after-a-phd-in-systematic-musicology-how-you-might-prepare-for-industry/)
 
 ## Hire Me 
 

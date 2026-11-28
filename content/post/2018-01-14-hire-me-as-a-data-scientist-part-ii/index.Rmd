@@ -18,7 +18,7 @@ I also don't really have a ton of experience (yet!) in recommendation systems, t
 My goals in coming up with three beers to recommend were to:
 
 1. Try to find the most popular beer among super users of the website
-2. Find a [bizzaro](https://youtu.be/IcjSDZNbOs0?t=31s) beer that matched the profile of my first beer, but lives in the [long tail](https://books.google.com/books?hl=en&lr=&id=DTeZAAAAQBAJ&oi=fnd&pg=PT6&dq=anderson+2006+long+tail&ots=MpaGpMbdfD&sig=25QPk_RCCNU2yFoo9nsU0hrt0sc#v=onepage&q=anderson%202006%20long%20tail&f=false) of the ratings distribution
+2. Find a [bizarro](https://youtu.be/IcjSDZNbOs0?t=31s) beer that matched the profile of my first beer, but lives in the [long tail](https://books.google.com/books?hl=en&lr=&id=DTeZAAAAQBAJ&oi=fnd&pg=PT6&dq=anderson+2006+long+tail&ots=MpaGpMbdfD&sig=25QPk_RCCNU2yFoo9nsU0hrt0sc#v=onepage&q=anderson%202006%20long%20tail&f=false) of the ratings distribution
 3. Find the best Beer sans Booze (Highest Rating with lowest ABV)
 
 So let's begin!
@@ -140,7 +140,7 @@ super.reviews.cream.of.crop[, .(mean_review_overall = mean(review_overall)), by 
 And we have our winner!
 It's [Pliny The Elder](https://www.beeradvocate.com/beer/profile/863/7971/) from Russian River Brewing Company as my first beer recommendation!
 
-## Bizzaro Beer
+## Bizarro Beer
 
 Now Pliny The Elder seemed to be a pretty popular beer. 
 But what if I was trying to sketch out some ideas about what other beers I could recommend to beer lovers who like Pliny The Elder? 
@@ -188,10 +188,10 @@ beer.metrics <- beer.reliable[, .(mean_review_overall = mean(review_overall),
 less.reviewed.beers <- number.of.reviews[NumberOfReviews <= 100 & NumberOfReviews >= 30]
 ## Make vector to help find IPAs
 find.IPA <- str_detect(string = less.reviewed.beers$beer_name_unique, pattern = "Imperial IPA")
-bizzaro.candidates <- less.reviewed.beers[find.IPA]
+bizarro.candidates <- less.reviewed.beers[find.IPA]
 
 #Create Table
-bizzaro.candidates.metrics <- bizzaro.candidates[beer.metrics, on = "beer_name_unique", nomatch=0]
+bizarro.candidates.metrics <- bizarro.candidates[beer.metrics, on = "beer_name_unique", nomatch=0]
 ```
 
 Of these less reviewed beers, I now needed to find the one that was “closest” on the few dimensions I had to work with. 
@@ -213,7 +213,7 @@ rrbcpteadii.metrics <- beer[beer_name_unique == "Russian River Brewing Company P
 ## Create vector for looping over
 key.vector <- as.vector(rrbcpteadii.metrics)
 ## Pull off the tags of our search
-search.vector <- bizzaro.candidates.metrics[, -c(1,2)]
+search.vector <- bizarro.candidates.metrics[, -c(1,2)]
 
 ## Sanity check that what we are going to subtract has same names
 names(key.vector)
@@ -226,9 +226,9 @@ search.vector[1]- key.vector
 ipa.distances <- apply(search.vector, 1, function(x) x - key.vector)
 ipa.distances.dt <- data.table(do.call(rbind.data.frame,ipa.distances))
 ## Combine this back with vector with names
-bizzaro.candidates.distances <- cbind(bizzaro.candidates.metrics, ipa.distances.dt)
+bizarro.candidates.distances <- cbind(bizarro.candidates.metrics, ipa.distances.dt)
 ## Sort our data by overall and see if we have a good match!
-bizzaro.candidates.distances[order(-mean_review_overall)]
+bizarro.candidates.distances[order(-mean_review_overall)]
 ```
 Of course if I were building a real recommendation machine I could start talking about what factors are more important for what users and what factors are more predictive than others, but this seems like an OK enough solution to at least have completed my _a priori_ goal.
 

@@ -19,6 +19,6 @@ The general idea is to return to Milwaukee for several weeks, take a bit of a br
 
 I'll be stepping back from a lot of my other responsibilities and communication channels once I am off my full-time contract so I can properly re-charge for whatever is next.
 
-If you'd like to help me out, [please write a nice reccomendation for me on my LinkedIn](https://www.linkedin.com/in/david-john-baker-phd/).
+If you'd like to help me out, [please write a nice recommendation for me on my LinkedIn](https://www.linkedin.com/in/david-john-baker-phd/).
 I imagine that'll be quite helpful when it comes time to apply for work.
 Always happy to return the favor as well. 

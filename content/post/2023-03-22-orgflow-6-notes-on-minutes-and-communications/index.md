@@ -47,7 +47,7 @@ Next comes the actual meeting itself, where I hold my hottest take:
 You should not have meetings without agendas.
 No agenda, no meeting.
 
-I first came across via [Greg Wilson](https://docs.google.com/presentation/d/1HSdgVQjq0d3UYh-aA4uWHXxYYpySn_xXwfn_M4Ms8Ts/htmlpresent) while doing my Posit tidvyerse training and this belief has now been cemented since it's common practice at the [Music Cognition Group](https://www.mcg.uva.nl/).
+I first came across via [Greg Wilson](https://docs.google.com/presentation/d/1HSdgVQjq0d3UYh-aA4uWHXxYYpySn_xXwfn_M4Ms8Ts/htmlpresent) while doing my Posit tidyverse training and this belief has now been cemented since it's common practice at the [Music Cognition Group](https://www.mcg.uva.nl/).
 
 In addition to having an agenda, I also strongly suggest having some sort of leader or chair of the meeting, or what I jokingly refer to as the taskmaster.
 This also is inspired from Greg's notes above. 

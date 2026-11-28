@@ -34,7 +34,7 @@ Most data probably exists somewhere between these extremes.
 I would bet that many fields of research have their own version of this continuum and I know my area of expertise in computational musicology is no different.
 Yes, we have a lot of data sets out there that you can use, but the thing is that if you study something as big and amorphous as "music", you're rarely going to be able to find what you want in terms of a usable data set if you have a very specific question you want to answer.
 
-There are [tons of great music datasets](http://www.ismir.net/resources/datasets/) from the [music information retrevial](https://musicinformationretrieval.com/) world, but many of these data sets tend to deal with audio data (like the waveform playing music to your headphones) rather than something that looks like sheet music.
+There are [tons of great music datasets](http://www.ismir.net/resources/datasets/) from the [music information retrieval](https://musicinformationretrieval.com/) world, but many of these data sets tend to deal with audio data (like the waveform playing music to your headphones) rather than something that looks like sheet music.
 
 There's tons of cool stuff that can be done with  audio data (recommendation systems, the Shazam algorithm, dynamic time warping), but it's very difficult to work with "the notes" (as a music theorist) with this kind of data.
 You need a digitized version of the score to be able to do this.
@@ -112,7 +112,7 @@ The fourth figure plots another aspect that might not be of immediate interest t
 
 ![](Figure_4.png){width=100%}
 
-Contour is not really something most people think or talk about when it comes to picking vocabulary to describe why they like certain melodies (unless you're working your way through [Dr. Jacob Gran's counterpoint vidoes](https://www.youtube.com/watch?v=VlvUmS5GUxg)), but contour plays a very big role in the melody literature.
+Contour is not really something most people think or talk about when it comes to picking vocabulary to describe why they like certain melodies (unless you're working your way through [Dr. Jacob Gran's counterpoint videos](https://www.youtube.com/watch?v=VlvUmS5GUxg)), but contour plays a very big role in the melody literature.
 
 I won't get into that here, but through this Figure I just wanted to show the high level similarity between my little _MeloSol_ corpus and some of the other corpora that are also single line melodies.
 We have the _Essen_ collection (split between geographic region since there is an Asian subset of it) as well as some _Densmore_ melodies. 

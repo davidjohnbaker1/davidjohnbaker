@@ -200,7 +200,7 @@ This [link here](https://shanahdt.github.io/mus-345-445/emp_methods_workshop/pap
 
 (contributed and hosted by [Daniel Shanahan](https://www.music.northwestern.edu/faculty/profile/daniel-shanahan))
 
-#### Commmiting to signposting 
+#### Committing to signposting 
 
 It's OK, important, and makes it easier for your reader if commit to some sort of signposting.
 What this means in practice is that if you say you are going to talk about three possible explanations for you data, you do that, in the order you brought them up.
@@ -254,7 +254,7 @@ They often want to delineate the sounds that people might actively experience in
 
 But to get to the actual issue, it almost follows a meme like template:
 
-> Does the existance of "real" music imply the exitance of "unreal" or "fake" or "not real" music?
+> Does the existence of "real" music imply the existence of "unreal" or "fake" or "not real" music?
 
 For native English speakers, unreal, fake and not real all carry a lot of (different) baggage when it would come to describing music.
 

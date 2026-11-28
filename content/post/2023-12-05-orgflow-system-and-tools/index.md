@@ -70,7 +70,7 @@ If I'm out and about, I throw it on my calendar from my phone or write it down o
 The Capture document is basically just a virtual "in" tray. 
 The other documents are much more structured.
 
-### Within Areas of Organzation 
+### Within Areas of Organization 
 
 I organize the contents within each of the files related to areas of focus (e.g. UvA, Personal Life, etc.) using a hierarchy that is essentially just indenting an outline.
 
@@ -117,10 +117,10 @@ It might sound weird, but the best part of this review is seeing projects you st
 This stands in contrast to my older relationship with the many projects I would have on ("the backlog") and feel a terrible sense of shame and guilt when I would randomly remind myself of this paper that I never finished.
 The real psychological effects of this are really well articulated in the third section of the GTD book.
 
-I have also been trying to schedule in weekly, quartly, and yearly planning into this recently.
+I have also been trying to schedule in weekly, quarterly, and yearly planning into this recently.
 But I keep falling on my face when I try to do this, so when I get better at this, I will report back.
 
-### Refernce System 
+### Reference System 
 
 One of the things I really like about the GTD mindset is that you are allowed to, and even encouraged to store anything and everything as a reference.
 This includes every weird paper, video, blog post, book, podcast, tweet I might want to later revisit.

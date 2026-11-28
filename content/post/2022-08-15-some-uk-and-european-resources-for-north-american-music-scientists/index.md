@@ -30,7 +30,7 @@ Many UK and EU projects follow this model and if you're interested in just seein
 
 * ISMIR → community@ismir.net → https://groups.google.com/a/ismir.net/g/community 
 * MEI → mei-l@lists.uni-paderborn.de → https://lists.uni-paderborn.de/mailman/listinfo/mei-l 
-* Musiology All → MUSICOLOGY-ALL@JISCMAIL.AC.UK → https://www.jiscmail.ac.uk/cgi-bin/webadmin?A0=musicology-all
+* Musicology All → MUSICOLOGY-ALL@JISCMAIL.AC.UK → https://www.jiscmail.ac.uk/cgi-bin/webadmin?A0=musicology-all
 * DMRN → DMRN-LIST@JISCMAIL.AC.UK → https://www.jiscmail.ac.uk/cgi-bin/wa-jisc.exe
 * Digital Musicology → DIGITALMUSICOLOGY@JISCMAIL.AC.UK → https://www.jiscmail.ac.uk/cgi-bin/wa-jisc.exe
 * Music and Science → MUSIC-AND-SCIENCE@JISCMAIL.AC.UK → https://www.jiscmail.ac.uk/cgi-bin/wa-jisc.exe
@@ -85,7 +85,7 @@ I also know that the Oxbridge groups sometimes have money set aside for PhDs, ma
 
 ## More Ideas
 
-The other places to check out for our field of music and science are the very big centers that seem to have a lot of funding capabilties (as evidenced by the size of the groups/publications) might include:
+The other places to check out for our field of music and science are the very big centers that seem to have a lot of funding capabilities (as evidenced by the size of the groups/publications) might include:
 
 * [Max Plack Empirical Aesthetics](https://www.aesthetics.mpg.de/en.html)
 
@@ -126,7 +126,7 @@ The long story short is there are places to fund work after your PhD in Europe (
 
 ## Addendum: Writing Advice if English is not your first language
 
-> Note: I have had the privlidge of not only having English as my first language, but also never having had to work in another langauge, so consider this when reading my advice on this! 
+> Note: I have had the privilege of not only having English as my first language, but also never having had to work in another language, so consider this when reading my advice on this! 
 
 Lastly, I would be remiss not to mention that when applying for these types of funding schemes/grants, they are incredibly competitive.
 What that means from a practical point of view (and was inspired by the person who inspired me to write this post instead of send a long email that will never see the light of day) is that it is extremely important that the writing, grammar, spelling, and formatting of these applications is of the highest quality.
@@ -138,7 +138,7 @@ Find a few people you trust to do this type of proofreading for you and make sur
 In my experience working with students whose first language is not English, I always try to take a moment and make three points very clear when we start writing things together:
 
 1. Academic writing is difficult even for native speakers (reviewers have asked if I am a native speaker before!) so regardless of someone's background, part of the joint-writing process is about making sure the tone is right and all authors on a document should feel free to comment on how something is said.
-2. That said, when I do suggest a change in wording/phrasing in a joint-document, in addition to changing the text, I **always** try to provide an explanation of why this was changed. If you do not do this as a native speaker, this is not at all helpful for whoever wrote the first draft and completely neglects the responsibility and privlidge you have in an educational setting that presumes mastery of academic English! It takes a lot of time and effort to do this, but at the end of the day, we all work in higher *education* and learning to write is part of this. 
+2. That said, when I do suggest a change in wording/phrasing in a joint-document, in addition to changing the text, I **always** try to provide an explanation of why this was changed. If you do not do this as a native speaker, this is not at all helpful for whoever wrote the first draft and completely neglects the responsibility and privilege you have in an educational setting that presumes mastery of academic English! It takes a lot of time and effort to do this, but at the end of the day, we all work in higher *education* and learning to write is part of this. 
 3. It its perfectly OK to use something like Grammarly to help write, but please your colleagues know if you are doing this so they know if a change that is made is because of the author or a bot. 
 
 The best advice I could give on any of this probably comes from my Dad who always insists on writing anything and everything down. 

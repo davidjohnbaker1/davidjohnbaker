@@ -25,7 +25,7 @@ While this has been a bit of a shock, I’ve been thinking about my time at Flat
 Looking over everything I did mull over, it’s quite long so I’ve broken it up into three parts:
 
 * What Did I Just Do?: A prosaic setting of my resume
-* Vocationtional Vicissitudes: My thoughts on why vocationalism versus the liberal arts helps me understand higher education
+* Vocational Vicissitudes: My thoughts on why vocationalism versus the liberal arts helps me understand higher education
 * My Dream AD (Applicant’s Description): Things I Might Want to do Next with My Job
 
 As always, thanks for caring about me and reading my blog posts. 
@@ -48,7 +48,7 @@ Many of us are now also on the job market now and if you are reading this and wa
 
 I also lectured a bit on other topics that I personally like a lot such as clustering, principal components analysis, and was always the one to give my obligatory Introduction to R and the Tidyverse workshop. We taught mostly Python, so I wouldn’t have been able to sleep at night without introducing them to R. 
 
-As of today, we’ve graduated a sizeable batch of students and have placed many of them in jobs.^[I don't want to go into the numbers I keep here since that probably counts as sensative information to post publicly, but the students are doing well. We'll have to wait for our next third part audit for the official numbers.] 
+As of today, we’ve graduated a sizeable batch of students and have placed many of them in jobs.^[I don't want to go into the numbers I keep here since that probably counts as sensitive information to post publicly, but the students are doing well. We'll have to wait for our next third part audit for the official numbers.] 
 We're not at 100% yet like our [Software Engineering program was able to do](https://hi.flatironschool.com/rs/072-UWY-209/images/Flatiron%20School%20Jobs%20Report.pdf?_ga=2.75036818.1013998130.1593420746-1423311562.1570117877), but I get messages from students when they eventually get jobs and it’s always the best part of my day.
 Our students have gone on to work from companies ranging from start-ups, to educational programs like Flatiron School, to more high visibility brands like Nielsen and the Bank of England.
 
@@ -67,7 +67,7 @@ And although it wasn’t what I thought I would be doing straight after my PhD, 
 
 By far, the best part of the job was working with the bootcamp students.
 This group of students was by far the most engaged collective of learners I have ever worked with.
-To contextualise this, prior to teaching data science at Flatiron, the students from the two areas subjects in higher education I had experience with were both music theory and aural skills (a subset of music notorious for having undergraduates historically question the content area’s utility) as well as statistics for doctoral level psychologists (where a majority of the class was clinical psychologists who, for good reason, question both the quantification, reficication, and reductionism of quantitative methods).
+To contextualise this, prior to teaching data science at Flatiron, the students from the two areas subjects in higher education I had experience with were both music theory and aural skills (a subset of music notorious for having undergraduates historically question the content area’s utility) as well as statistics for doctoral level psychologists (where a majority of the class was clinical psychologists who, for good reason, question both the quantification, reification, and reductionism of quantitative methods).
 
 In contrast to undergraduate music majors and clinical psychologists^[Obviously there were some in each group that were really into each class, I don’t mean to portray this as apathy], none of the students at Flatiron were in my classes because they were “required to for graduation” and instead most of them had quit their jobs hoping to change the entire trajectory of their career.
 You fork out a lot of cash to do programs like this and that’s not something they took lightly as students and thus it was not something we took lightly as instructors. 
