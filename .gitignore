@@ -1,7 +1,19 @@
+# R / RStudio / Positron
 .Rproj.user
 .Rhistory
 .RData
 .Ruserdata
 blogdown
-.DS_Store # if a windows user, Thumbs.db instead
-public/ # if using Netlify
+
+# OS and editor junk
+.DS_Store
+Thumbs.db
+*~
+
+# Hugo build artifacts
+.hugo_build.lock
+resources/_gen/
+
+# Built site. Netlify runs `hugo` itself, so public/ should not need to be
+# tracked. Left disabled until that's confirmed; see AGENTS.md.
+# public/
