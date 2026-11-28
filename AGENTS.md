@@ -48,6 +48,10 @@ download `hugo_<ver>_darwin-universal.pkg` from the GitHub releases page, then r
 - `partials/nav.html`: `.Site.RSSLink` replaced with `.Site.Home.OutputFormats.Get "rss"`.
 - `_default/single.html`: Disqus template removed.
 - `_default/baseof.html`: `.Site.LanguageCode` changed to `.Site.Language.Locale`.
+- **Favicon**: the 🎧 emoji, rendered to PNG with `ragg` (Apple Color Emoji font) and saved in
+  root `static/` under the theme's file names (`favicon-*.png`, `favicon.ico`,
+  `apple-touch-icon.png`, `android-chrome-*.png`, `mstile-*.png`), which override the
+  theme's copies. The `mask-icon` (Safari pinned tab) link was removed from `head.html`.
 - **Solarized Light colors**: the palette is set in the `// COLORS` block at the top of
   `main.scss`. The original variable names (`$teal`, `$gray-*`) are kept but now hold Solarized
   values, and there's a new `$background`. Hard-coded colors were also changed to match:
