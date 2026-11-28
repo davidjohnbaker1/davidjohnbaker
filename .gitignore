@@ -17,3 +17,6 @@ resources/_gen/
 # Built site. Netlify runs `hugo` itself, so public/ should not need to be
 # tracked. Left disabled until that's confirmed; see AGENTS.md.
 # public/
+
+# sass R package cache (written when recompiling main.css)
+.sass_cache_keys

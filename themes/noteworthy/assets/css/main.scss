@@ -1,15 +1,18 @@
 /* VARIABLES ========================================================================== */
 
 // COLORS
-$teal: #63BDA2;
-$teal-darker: #359377;
-$gray-background: #F7F7F7;
-$gray-table-border: #EEEEEE;
-$gray-lightest: #D2D2D2;
-$gray-light: #ABABAB;
-$gray-medium: #898989;
-$gray-dark: #5F5F5F;
-$highlight: #FFEC5C;
+// LOCAL PATCH: Solarized Light palette (https://ethanschoonover.com/solarized/).
+// Variable names are kept from the original theme so the rest of the file is unchanged.
+$background: #FDF6E3;        // base3
+$teal: #268BD2;              // blue: links
+$teal-darker: #2AA198;       // cyan: link hover
+$gray-background: #EEE8D5;   // base2: code blocks, table headers
+$gray-table-border: #EEE8D5; // base2
+$gray-lightest: #DDD6C1;     // between base2 and base1: dividers, blockquote bar
+$gray-light: #93A1A1;        // base1: dates, tags, footer
+$gray-medium: #839496;       // base0
+$gray-dark: #657B83;         // base00: body text
+$highlight: rgba(181, 137, 0, 0.25); // yellow, translucent: <mark>
 
 // FONTS
 $serif: "Noto Serif","Segoe UI","Helvetica Neue",Helvetica,Roboto,FreeSans,serif;
@@ -42,6 +45,7 @@ html {
 
 body {
     color: $gray-dark;
+    background-color: $background;
     font-family: $sans-serif;
     margin: 0;
     font-size: 1.1rem;
@@ -86,14 +90,14 @@ h2 {
     a {
         text-decoration: none;
         position: relative;
-        text-shadow: 0px -2px 0 white, 0px -1px 0 white, 0px 0px 0 white, 2px -2px 0 white, 2px -1px 0 white, 2px 0px 0 white, -2px -2px 0 white, -2px -1px 0 white, -2px 0px 0 white, 1px -2px 0 white, 1px -1px 0 white, 1px 0px 0 white, -1px -2px 0 white, -1px -1px 0 white, -1px 0px 0 white, 0px -2px 0 white, 0px -1px 0 white, 0px 0px 0 white;
-        box-shadow: 0 -1px 0 0 white inset, 0 -2px 0 0 transparent inset;
+        text-shadow: 0px -2px 0 $background, 0px -1px 0 $background, 0px 0px 0 $background, 2px -2px 0 $background, 2px -1px 0 $background, 2px 0px 0 $background, -2px -2px 0 $background, -2px -1px 0 $background, -2px 0px 0 $background, 1px -2px 0 $background, 1px -1px 0 $background, 1px 0px 0 $background, -1px -2px 0 $background, -1px -1px 0 $background, -1px 0px 0 $background, 0px -2px 0 $background, 0px -1px 0 $background, 0px 0px 0 $background;
+        box-shadow: 0 -1px 0 0 $background inset, 0 -2px 0 0 transparent inset;
         background-size: 1px 1em;
         position: relative;
         transition: all 0.6s cubic-bezier(0.075, 0.82, 0.165, 1);
 
         &:hover {
-            box-shadow: 0 -1px 0 0 white inset, 0 -2px 0 0 $gray-dark inset;
+            box-shadow: 0 -1px 0 0 $background inset, 0 -2px 0 0 $gray-dark inset;
             transition: all 1s cubic-bezier(0.075, 0.82, 0.165, 1);
         }
     }

@@ -17,6 +17,8 @@ markup:
   goldmark:
     renderer:
       unsafe: true
+  highlight:
+    style: solarized-light
 params:
   author:
     name: David John Baker

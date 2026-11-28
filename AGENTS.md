@@ -48,6 +48,13 @@ download `hugo_<ver>_darwin-universal.pkg` from the GitHub releases page, then r
 - `partials/nav.html`: `.Site.RSSLink` replaced with `.Site.Home.OutputFormats.Get "rss"`.
 - `_default/single.html`: Disqus template removed.
 - `_default/baseof.html`: `.Site.LanguageCode` changed to `.Site.Language.Locale`.
+- **Solarized Light colors**: the palette is set in the `// COLORS` block at the top of
+  `main.scss`. The original variable names (`$teal`, `$gray-*`) are kept but now hold Solarized
+  values, and there's a new `$background`. Hard-coded colors were also changed to match:
+  the SVG `fill` in `layouts/index.html` (paginator arrows) and `partials/social.html` (icons),
+  and the `theme-color` meta in `head.html`. `config.yaml` sets
+  `markup.highlight.style: solarized-light` for future fenced code blocks; old posts' code
+  blocks just use the `pre` background.
 
 ## Config gotchas (Hugo 0.170)
 
