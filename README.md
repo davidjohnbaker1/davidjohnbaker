@@ -33,6 +33,36 @@ I am still in the process of updating content from the migration.
 5. `blogdown::check_site()`, then `blogdown::stop_server()`.
 6. Commit, then `git push` yourself. Netlify rebuilds the site from GitHub.
 
+# How to edit the main pages (About, Academic, Industry, ...)
+
+Each menu item at the top of the site is a plain Markdown file in `content/`:
+
+| Menu item | File | Notes |
+|---|---|---|
+| About | `content/about.md` | |
+| Blog | `content/archives.md` | Auto-generated list of posts; no text to edit. |
+| Academic | `content/academic.md` | |
+| Industry | `content/industry.md` | |
+| Teaching | `content/teaching.md` | |
+| Service | `content/service.md` | |
+| Tags | (none) | Built automatically from post `tags:`. |
+
+1. Open the file and edit the text below the `---` front matter block. Use normal
+   Markdown (`## Heading`, `**bold**`, `[link text](https://...)`).
+2. To link a PDF (CV, resume, paper), put the file in `static/ref/` (or
+   `static/academic/papers/`) and link it as `/ref/file-name.pdf`. When you replace
+   a CV, update every link to it; `grep -rn "ref/" content/*.md` finds them.
+3. Preview with `blogdown::serve_site()`; the page refreshes as you save.
+4. Commit, then push yourself.
+
+To add, remove, rename or reorder menu items, edit the `menu: main:` list in
+`config.yaml` (`name` is the label, `url` the page, `weight` the order, lowest
+first). A new page also needs a matching `content/<name>.md` with
+`title:` and `type: section` in its front matter, like the existing ones.
+
+The tagline under the site title ("Music, Theory, Sciences") is `params: description`
+in `config.yaml`, and the social icons are the `params` URLs below it.
+
 # How to check the site locally before pushing
 
 Run these in R from the project (open `minimal_website.Rproj` first).
