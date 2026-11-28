@@ -3,10 +3,9 @@ title: Teaching
 type: section
 ---
 
-A major part of my professional identity is being an educator.
-Below is a collection of materials related to my teaching. 
-
-If you'd like to hire me for a workshop [please send me an email](mailto:davidjohnbaker1@gmail.com?subject=[Workshop]).
+I enjoy teaching what I know to others.
+Below are some examples of materials I've created or delivered on a few academic topics.
+There are also some recent webinars I've done for my company, but those are listed elsewhere.
 
 ## Materials Created 
 

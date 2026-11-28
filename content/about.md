@@ -1,24 +1,18 @@
 ---
-date: "2024-05-10"
+date: "2025-11-28"
 title: About
 type: section
 ---
 
-I'm in a transition period of my career.
-I spent the last six years working as an academic and applied (data) scientist in the UK and Europe. 
+This blog is the internet home of all my academic work.
+Check out [this new website I made](https://redgranite.group/) that gives a better overview of my professional life.
 
-I now live in Portland, Maine and am actively looking for either:
+After getting my PhD in 2019, I spent six years working as an academic in London and Amsterdam. 
+I moved back to the USA a few years ago and still try to [stay connected to this world](https://bsky.app/profile/davidjohnbaker.bsky.social/feed/musicscience) given my interest in all things music, theory, and the sciences.
 
-- full time data science work in my area of expertise OR 
-  - music, science, stats, ML, R, Python 
-- general contract work in data science and data science education.
+I now live in a small town in Western Maine where I am slowly building a small business called [Bolero](https://hellobolero.com/) that helps performing arts organizations analyze their data.
+If you'd like to work with me on a data project, I'd love to talk.
 
-If you want ...
-
-* to see what I'm up to, check out my **[blog](https://davidjohnbaker.rbind.io/archives/)**,
-* learn more about me, have a look around this website or download my 
-  - [CV](https://davidjohnbaker.rbind.io/ref/DJB_CV_20240110.pdf) 
-  - [resume](https://davidjohnbaker.rbind.io/ref/baker_resume_20240510.pdf)
-* help with something, please [send me an email](mailto:davidjohnbaker1@gmail.com) or [book a time to talk with me](https://calendly.com/davidjohnbaker/office-hours)
+I try to always make myself available to help students, so if you think I could help you with something, please do not hesitate to reach out and [send me an email](mailto:davidjohnbaker1@gmail.com).
 
 :wq

@@ -8,7 +8,7 @@ tags: [article, music science, peer review, publication, anti-racism, smpc]
 draft: false
 ---
 
-Today we submitted the transcript of the panel that the [Society for Music and Perception's Anti Racism and Equity Committee](https://musicperception.org/smpc-arec.html) organized at last summer's conference in Portland, Oregon. 
+Today we submitted the transcript of the panel that the [Society for Music and Perception's Anti Racism and Equity Committee](https://www.musicperception.org/committees) organized at last summer's conference in Portland, Oregon. 
 
 {{< resize-image src="anti-racism.png" alt="" >}}
 

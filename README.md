@@ -5,16 +5,6 @@ This is the readme for my website.
 
 I am still in the process of updating content from the migration. 
 
-# Migration 
-
-* [ ] Spell Check It all 
-* [ ] Insert Missing Links on Icons  
-* [ ] Load In All PDFs Pubs to Host 
-* [X] Migrate Old Materials 
-* [ ] Clean Old Tags 
-* [X] Find All Old Images 
-* [ ] Launch on New Server
-
 # Future Posts 
 
 * [ ] Aural Skills Chapter
@@ -54,6 +44,9 @@ Each menu item at the top of the site is a plain Markdown file in `content/`:
    a CV, update every link to it; `grep -rn "ref/" content/*.md` finds them.
 3. Preview with `blogdown::serve_site()`; the page refreshes as you save.
 4. Commit, then push yourself.
+
+The `:wq` at the end of a page or post is my sign-off (a Vim joke). It's
+intentional, so leave it in.
 
 To add, remove, rename or reorder menu items, edit the `menu: main:` list in
 `config.yaml` (`name` is the label, `url` the page, `weight` the order, lowest

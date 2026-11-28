@@ -3,13 +3,8 @@ title: Industry
 type: section
 ---
 
-I also am involved on project related to **data education**, **audio branding**, and **data science**.
-
-## Data Education 
-
-* I am a [Posit tidyverse instructor](https://education.rstudio.com/trainers/), here is my [ certification](https://github.com/davidjohnbaker1/rstudio_certification_training)
-* I used to teach as Lead Instructor of Data Science at Flatiron School 
-* I sometimes assess Masters level, data science UK apprenticeships for [Doran Scott Williams](www.dsw.co.uk) 
+Most of the "applied" work I did as an academic relates to the world of audio branding.
+I also have a lot of experience teaching and assessing adult learners on technical topics related to data, science, and coding.
 
 ## Audio Branding 
 
@@ -19,14 +14,8 @@ I also am involved on project related to **data education**, **audio branding**,
 * I designed scientific studies with [MassiveMusic]() for [GSK]() [Internal]
 * I spoke as an expert in about sound and well-being for [Panasonic]() [Internal]
 
+## Data Education 
 
-## Learning for Students
-
-
-* [Values to Value Slide Deck for Early Career Academics](https://docs.google.com/presentation/d/1dZEO8i__Q6nZGzXccFkTEnwktxdAJYPhuVb1Lo0ekxk/edit?usp=sharing)
-* [AMP Talk on Data Science after Academia](https://davidjohnbaker.rbind.io/posts/2022-05-05-considering-plan-d-data-science-after-academia/)
-* [Preparing for Industry after Systematic Musicology](https://davidjohnbaker.rbind.io/posts/2020-06-09-life-after-a-phd-in-systematic-musicology-how-you-might-prepare-for-industry/life-after-a-phd-in-systematic-musicology-how-you-might-prepare-for-industry/)
-
-## Hire Me 
-
-If you'd like to hire me as a consultant on an upcoming project, please [email me](mailto:davidjohnbaker1@gmail.com?subject=[Consultancy%20Inquiry]).
+* I am a [Posit tidyverse instructor](https://education.rstudio.com/trainers/), here is my [ certification](https://github.com/davidjohnbaker1/rstudio_certification_training)
+* I used to teach as Lead Instructor of Data Science at Flatiron School 
+* I assessed over 100 Masters level, data science UK apprenticeships for [Doran Scott Williams](https://www.dswlearning.co.uk/) before they [retired the standard](https://skillsengland.education.gov.uk/apprenticeships/st0759-v1-0) 

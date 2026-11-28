@@ -3,17 +3,16 @@ title: Service
 type: section
 ---
 
-It's important to give back to the communities that helped me get where I am today. 
+When employed as an academic, I enjoy engaging in service for organizations that I find meaningful.
 
-## Recent Service 
+## Past Service
 
-* Organizer and co-chair of the Ethics work group for the [Musicality and Genomics Consortium](https://www.mcg.uva.nl/musicgens/index.html) 
-* Former chair of the [Society for Music Perception and Cognition's](https://www.musicperception.org/) [Anti-Racism and Equity Committee](https://musicperception.org/smpc-arec.html).
-* [Proceedings Chair for Digital Libraries for Musicology Conference 2022](https://dlfm.web.ox.ac.uk/9th-international-conference-on-digital-libraries-for-musicology)
-* [Member of Society for Music Perception and Cognition's Anti-Racism Committee](https://www.musicperception.org/)
-* Former [Mentor on WiMIR Mentoring Program](https://wimir.wordpress.com/mentoring-program/)
-* Former [SMPC Trainee Member](https://davidjohnbaker.rbind.io/posts/2019-07-31-smpc-for-students/smpc-for-students/)
-* Former [Toynbee Hall Residential Volunteer Researcher](https://davidjohnbaker.rbind.io/posts/2019-06-14-thank-you-toynbee/thank-you-toynbee/)
+* Organizer, Ethics work group co-chair for the [Musicality and Genomics Consortium](https://www.mcg.uva.nl/musicgens/index.html) 
+* Chair, member of the [SMPC](https://www.musicperception.org/)'s [AREC](https://www.musicperception.org/committees)
+* [Proceedings Chair](https://dlfm.web.ox.ac.uk/9th-international-conference-on-digital-libraries-for-musicology) for DLFM 2022
+* Mentor on [WiMIR](https://wimir.wordpress.com/mentoring-program/)
+* [SMPC Trainee Rep](https://davidjohnbaker.rbind.io/posts/2019-07-31-smpc-for-students/smpc-for-students/)
+* [Toynbee Hall Residential Volunteer Researcher](https://davidjohnbaker.rbind.io/posts/2019-06-14-thank-you-toynbee/thank-you-toynbee/)
 
 ## Advice
 

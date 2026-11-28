@@ -13,7 +13,7 @@ According to the email the responsibilities of the position are to:
 
 {{< resize-image src="smpcanti.png" alt="" >}}
 
-As current chair of the [Anti-Racism and Equity Committee](https://musicperception.org/smpc-arec.html) I see it as very important to make sure that the nomination committee has a large pool of applicants to chose from. 
+As current chair of the [Anti-Racism and Equity Committee](https://www.musicperception.org/committees) I see it as very important to make sure that the nomination committee has a large pool of applicants to chose from. 
 So to encourage some self nominations and give clarity as to what this position actually entails, here are a few reasons you might be interested:
 
 Firstly, this is resource rich position relative to the size of the organization.
@@ -26,7 +26,7 @@ Unlike _some_ organizations that seem to only have candidates for board position
 As a result of this selection process, we have thus far ended up with a motivated group of people who provide diverse perspectives and have access to the money to make things happens.
 
 Seconds, these _things_ you can make happen can then be the meaningful structural changes you wish to see in the society.
-Following SMPC's editorial in [Music Perception](https://online.ucpress.edu/mp/article/38/2/103/114274/Embracing-Anti-Racist-Practices-in-the-Music), the Executive Board and [Anti-Racism and Equity Committee](https://musicperception.org/smpc-arec.html) identified eight specific goals we wanted to accomplish that we thought would move us to being a more anti-racist society.
+Following SMPC's editorial in [Music Perception](https://online.ucpress.edu/mp/article/38/2/103/114274/Embracing-Anti-Racist-Practices-in-the-Music), the Executive Board and [Anti-Racism and Equity Committee](https://www.musicperception.org/committees) identified eight specific goals we wanted to accomplish that we thought would move us to being a more anti-racist society.
 
 This included items such as 
 - creating funding opportunities for under-represented members , 

@@ -70,6 +70,11 @@ download `hugo_<ver>_darwin-universal.pkg` from the GitHub releases page, then r
 - `ignoreFiles` excludes `.Rmd` so raw sources aren't copied into the site.
 - The Bluesky URL is stored in the `twitter` param (the theme only has a Twitter icon).
 
+## Writing conventions
+
+- `:wq` at the end of a page or post is David's sign-off (a Vim joke). It's intentional:
+  don't remove it or flag it as a stray Vim command.
+
 ## Post workflow
 
 See README.md: `new_post()` → `serve_site()` → `draft: false` → `check_site()` →
@@ -144,7 +149,7 @@ Result on 2026-11-28: clean build. The only live URL dropped was `/post/math-typ
 7. Broken links that already exist live (not caused by the cleanup):
    - Old-style internal links like `/post/blog-on-blogs/`, `/post/begin-the-fugue-part-ii/` and
      `/post/thank-you-toynbee/`, which should point to the current URLs.
-   - Bare web links without `https://` (`www.flatironschool.com`, `www.dsw.co.uk`, `medium.com`,
+   - Bare web links without `https://` (`www.flatironschool.com`, `medium.com`,
      `www.github.com`, `www.researchgate.com`, `www.sliethepie.com`).
    - A dead `sci-hub.tw` link.
 8. About and Academic link to different CV and resume versions in `static/ref/`; pick the
