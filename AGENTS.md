@@ -91,6 +91,38 @@ commit → David pushes.
 - Moved a stray Vim-encrypted root file named `\` to `~/Documents/website_vimcrypt_note`.
 - A git stash ("hugo server output accidentally written to public/") holds a local server
   render that was cleaned out of `public/`. It's safe to drop: `git stash drop`.
+- Spell check of all `content/` `.md`/`.Rmd`/`.html` (hunspell, en_US + en_GB), with about 117 typos
+  fixed. For old Rmd posts, fixes were applied to both `.Rmd` and the committed `.html` by
+  exact replacement, without re-knitting. "aalllll" (thank-you-toynbee) is intentional.
+- Theme colors changed to Solarized Light; favicon changed to the 🎧 emoji (see theme patches above).
+- README gained sections on writing posts, editing the main pages and menu, and checking locally.
+- David pushed the session's work to `origin/master` (through `fa730c4`). Push with
+  `git push origin master`, not `--tags`/`--all`, so the backup tag and branch stay local.
+  After the first deploy on Hugo 0.170.1, check the Netlify deploy log and the live site.
+
+## Pre-push deploy check (how it was verified)
+
+1. `git clone` the local repo into a temp dir, so only committed files are used.
+2. Run `HUGO_ENV=production hugo` there, the same command Netlify runs. This writes into the
+   clone's committed `public/`, just like Netlify.
+3. Fetch the live `https://davidjohnbaker.rbind.io/sitemap.xml` and confirm every URL exists in
+   the clone's `public/`. Also spot-check the PDFs under `/ref/` and `/academic/papers/`, the old
+   `/posts/...` URLs, `/index.xml` and `/favicon.ico`.
+4. Check internal `href`/`src` targets in freshly generated pages (build into a separate empty
+   dir with `hugo -d <tmp>`), then compare any failures with the live site, to tell new
+   breakage from old breakage.
+
+Result on 2026-11-28: clean build. The only live URL dropped was `/post/math-typesetting/`
+(the deleted demo post). All remaining broken links already 404 live (see Open items).
+
+## Local environment notes
+
+- A second, older Hugo exists at `/usr/local/bin/hugo`. blogdown uses
+  `~/Library/Application Support/Hugo/0.170.1/hugo`; in a terminal, call that path explicitly.
+- `layouts/shortcodes/blogdown/postref.html` (untracked) is auto-created by blogdown when it
+  tries to knit an Rmd. It isn't needed and can be ignored or deleted.
+- `serve_site()` tries to knit the two never-rendered "Hire Me" part I/II `.Rmd` posts and
+  fails (their beer data is missing). The preview still works.
 
 ## Open items
 
@@ -107,3 +139,14 @@ commit → David pushes.
 5. The repo is about 324 MB packed, mostly history. Shrinking it requires a history rewrite
    and a force push, so only with David.
 6. Old Academic-theme front matter keys (`featured`, `highlight`, per-post `math`) are unused by this theme.
+7. Broken links that already exist live (not caused by the cleanup):
+   - Old-style internal links like `/post/blog-on-blogs/`, `/post/begin-the-fugue-part-ii/` and
+     `/post/thank-you-toynbee/`, which should point to the current URLs.
+   - Bare web links without `https://` (`www.flatironschool.com`, `www.dsw.co.uk`, `medium.com`,
+     `www.github.com`, `www.researchgate.com`, `www.sliethepie.com`).
+   - A dead `sci-hub.tw` link.
+8. About and Academic link to different CV and resume versions in `static/ref/`; pick the
+   current ones.
+9. README "Migration" checklist: "Spell Check It all" could be ticked. "Insert Missing Links on
+   Icons" and "Load In All PDFs Pubs to Host" are partly done. "Clean Old Tags" and
+   "Launch on New Server" are not started.
