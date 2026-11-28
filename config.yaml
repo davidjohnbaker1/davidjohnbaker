@@ -1,30 +1,34 @@
 baseURL: https://davidjohnbaker.rbind.io
-languageCode: en-us
+locale: en-us
 title: David John Baker
 theme: noteworthy
-enableRobotsTXT: yes
-paginate: 4
+enableRobotsTXT: true
+pagination:
+  pagerSize: 4
 summaryLength: 10
-googleAnalytics: 'UA-109897649-1'
-disqusShortname: ''
+ignoreFiles: ['\.Rmd$', '\.Rmarkdown$', '_cache$']
 taxonomies:
   tag: tags
-author:
-  name: kimcc
+# Old blogdown posts are pre-rendered .html content files, which Hugo
+# blocks by default since v0.150
+security:
+  allowContent: ['! ^text/org$']
 markup:
   goldmark:
     renderer:
-      unsafe: yes
+      unsafe: true
 params:
+  author:
+    name: David John Baker
   description: Music, Theory, Sciences
   email: 'davidjohnbaker1@gmail.com'
-  enableKofi: no
-  github: 'www.github.com/davidjohnbaker1'
+  enableKofi: false
+  github: 'https://github.com/davidjohnbaker1'
   googlescholar: 'https://scholar.google.com/citations?user=tigU2AkAAAAJ&hl=en'
-  linkedin: 'www.linkedin.com/david-john-baker-phd'
-  math: yes
+  linkedin: 'https://www.linkedin.com/in/david-john-baker-phd'
+  math: true
   orcid: 'https://orcid.org/0000-0003-3921-7517'
-  showReadMore: no
+  showReadMore: false
   twitter: 'https://bsky.app/profile/davidjohnbaker.bsky.social'
 menu:
   main:
@@ -57,23 +61,6 @@ menu:
       url: /service/
       weight: 6
 privacy:
-  disqus:
-    disable: no
-  googleAnalytics:
-    anonymizeIP: yes
-    disable: no
-    respectDoNotTrack: no
-    useSessionStorage: no
-  instagram:
-    disable: no
-    simple: no
-  twitter:
-    disable: no
-    enableDNT: no
-    simple: no
-  vimeo:
-    disable: no
-    simple: no
   youtube:
-    disable: no
-    privacyEnhanced: yes
+    disable: false
+    privacyEnhanced: true
