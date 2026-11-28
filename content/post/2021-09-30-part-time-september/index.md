@@ -39,7 +39,7 @@ Given my remote, post-doc isolation, the regular meetings are also helping me st
 
 The student part will change soon though (see below).
 
-I have also been listening to [Alex Ross](https://twitter.com/alexrossmusic?lang=en)'s [Wagerism](https://www.waterstones.com/book/wagnerism/alex-ross/9780008422943) on audiobook purely due to the fact that I heard that the [study](https://www.frontiersin.org/articles/10.3389/fpsyg.2017.00662/full) I did ages ago on Wagner and leitmotives is referenced.
+I have also been listening to [Alex Ross](https://twitter.com/alexrossmusic?lang=en)'s [Wagnerism](https://www.waterstones.com/book/wagnerism/alex-ross/9780008422943) on audiobook purely due to the fact that I heard that the [study](https://www.frontiersin.org/articles/10.3389/fpsyg.2017.00662/full) I did ages ago on Wagner and leitmotives is referenced.
 
 Lastly, I have, for some reason or another, gotten very interested in fungi and mushrooms.
 I saw the paperback copy of [Entangled Life](https://www.merlinsheldrake.com/entangled-life) was available at my local book store and have been making my way slowly through that.

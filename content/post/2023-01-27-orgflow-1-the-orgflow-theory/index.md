@@ -112,7 +112,7 @@ You do the actual work.
 
 This is the reason why I use the H4 heading as the actionable TODO item.
 
-The actionable items is the basic unit of work that is needed to move wor forward.
+The actionable items is the basic unit of work that is needed to move work forward.
 Nearly every actionable item is tagged with a TODO.
 
 In org-mode, you can cycle through different TODO states (mine are TODO, WAITING, DONE DELEGATED, but can be whatever you want).
