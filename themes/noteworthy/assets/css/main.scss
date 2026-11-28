@@ -4,8 +4,8 @@
 // LOCAL PATCH: Solarized Light palette (https://ethanschoonover.com/solarized/).
 // Variable names are kept from the original theme so the rest of the file is unchanged.
 $background: #FDF6E3;        // base3
-$teal: #268BD2;              // blue: links
-$teal-darker: #2AA198;       // cyan: link hover
+$teal: #CB4B16;              // orange: links
+$teal-darker: #DC322F;       // red: link hover
 $gray-background: #EEE8D5;   // base2: code blocks, table headers
 $gray-table-border: #EEE8D5; // base2
 $gray-lightest: #DDD6C1;     // between base2 and base1: dividers, blockquote bar
@@ -56,7 +56,7 @@ article p {
     a {
         text-decoration: underline;
         text-decoration-skip-ink: auto;
-        color: $gray-dark;
+        color: $teal;
     }
 }
 
@@ -88,6 +88,7 @@ h2 {
     line-height: 1.4em;
 
     a {
+        color: $gray-dark;
         text-decoration: none;
         position: relative;
         text-shadow: 0px -2px 0 $background, 0px -1px 0 $background, 0px 0px 0 $background, 2px -2px 0 $background, 2px -1px 0 $background, 2px 0px 0 $background, -2px -2px 0 $background, -2px -1px 0 $background, -2px 0px 0 $background, 1px -2px 0 $background, 1px -1px 0 $background, 1px 0px 0 $background, -1px -2px 0 $background, -1px -1px 0 $background, -1px 0px 0 $background, 0px -2px 0 $background, 0px -1px 0 $background, 0px 0px 0 $background;
@@ -126,7 +127,7 @@ p {
 a {
     text-decoration: underline;
     text-decoration-skip-ink: auto;
-    color: $gray-dark;
+    color: $teal;
 }
 
 a,
@@ -135,7 +136,11 @@ a>svg {
 }
 
 a:visited {
-    color: $gray-dark;
+    color: $teal;
+}
+
+a:hover {
+    color: $teal-darker;
 }
 
 .color-link {
@@ -266,6 +271,7 @@ nav {
     line-height: 1.7em;
 
     a {
+        color: $gray-dark;
         font-family: $serif;
         font-size: 1.5em;
         text-decoration: none;

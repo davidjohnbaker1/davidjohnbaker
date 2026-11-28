@@ -54,8 +54,10 @@ download `hugo_<ver>_darwin-universal.pkg` from the GitHub releases page, then r
   theme's copies. The `mask-icon` (Safari pinned tab) link was removed from `head.html`.
 - **Solarized Light colors**: the palette is set in the `// COLORS` block at the top of
   `main.scss`. The original variable names (`$teal`, `$gray-*`) are kept but now hold Solarized
-  values, and there's a new `$background`. Hard-coded colors were also changed to match:
-  the SVG `fill` in `layouts/index.html` (paginator arrows) and `partials/social.html` (icons),
+  values, and there's a new `$background`. Links use orange `#CB4B16` (`$teal`), with red
+  `#DC322F` on hover (`$teal-darker`). This covers in-text links, the nav menu and the paginator;
+  the site title, post titles, tags and footer stay gray. Hard-coded colors were also changed to match:
+  the SVG `fill` in `layouts/index.html` (paginator arrows, orange) and `partials/social.html` (icons),
   and the `theme-color` meta in `head.html`. `config.yaml` sets
   `markup.highlight.style: solarized-light` for future fenced code blocks; old posts' code
   blocks just use the `pre` background.
